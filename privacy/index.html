@@ -20,25 +20,31 @@
 <p class="tag">Yeti or Not for iPhone</p>
 </div>
 </header>
-<p class="muted">Effective date: November 30, 2026</p>
+<p class="muted">Effective date: December 10, 2026</p>
 
 <h2>The short version</h2>
-<p>Yeti or Not does not collect, store, or share your personal information. Your game stays on your iPhone. The only things that leave it go to Apple's Game Center, if you use it, wherever you choose to send them, or to the developer if you choose to send feedback (see Feedback below).</p>
+<p>Yeti or Not does not collect your name, and it does not track you across other companies' apps or websites. There are no ads, and we do not sell data. Your game stays on your iPhone. If you leave "Share anonymous usage data" on (it is on unless you turn it off, in Settings), the app sends anonymous counts of how you play to TelemetryDeck, described below. The other things that leave the phone go to Apple's Game Center (if you use it), to wherever you choose to share them, or to the developer (if you send feedback; see Feedback below).</p>
 
 <h2>What the app does not do</h2>
 <ul>
 <li>It never asks for your name, location, contacts, photos, or any other personal information. The only exception is an optional email address in Send feedback, so the developer can reply.</li>
-<li>It contains no third-party analytics, no advertising SDKs, and no tracking. It does not track you across other apps or websites.</li>
-<li>It has no accounts and no in-app purchases. The developer receives no data from the app except feedback you choose to send.</li>
+<li>It contains no ads. It does not use the advertising identifier, and it does not ask to track you. The anonymous usage counts, if you leave them on, are described below.</li>
+<li>It has no accounts and no in-app purchases, and we do not sell data. The developer receives feedback you choose to send, and, if usage sharing is on, the anonymous usage counts described below.</li>
 </ul>
 
+<h2>Anonymous usage data</h2>
+<p>Settings has a switch, "Share anonymous usage data". It is on unless you turn it off. While it is on, the app sends anonymous counts of gameplay and interactions to <a href="https://telemetrydeck.com">TelemetryDeck</a>, an analytics service, so we can see where a run ends, where the short lesson is left, and whether people come back. For example, it counts when the app is opened, when runs start, end, or are left, when the lesson is shown, finished, or skipped, when the leaderboard is opened, and when a setting is changed.</p>
+<p>The counts are coarse. A distance is rounded to the nearest 100 metres. A time on the hill is rounded to the nearest 10 seconds. A score is rounded more loosely as it gets larger: to the nearest 100 below 2,000, the nearest 500 below 10,000, and the nearest 2,000 after that. We do not send your name, your Game Center name, anything you type, or an advertising identifier. To tell one install from another, the app keeps a random identifier on the device. TelemetryDeck receives only a hash of it. It is not your Apple ID, it is not linked to your identity, and it is not shared with advertisers.</p>
+<p>TelemetryDeck also receives, with each count, details such as the app version and build, the iOS version, the kind of device and its screen size, the time zone, the region and language, whether the phone is in dark mode, a few accessibility settings (such as reduced motion, bold text, and text size), the date and hour, and session counts (how many days and sessions, a typical session length, and the calendar date of the first session). The first time the app sends anything it also sends that this install is new. None of this is your name. These counts are not used for tracking or advertising.</p>
+<p>If you turn the switch off, one final count is sent to record that you turned it off, and counts that were already waiting to leave the phone may still be sent. After that, nothing is sent until you turn the switch back on. The switch is stored only on your device. Deleting the app deletes it, and the random identifier with it. TelemetryDeck handles the data it receives under <a href="https://telemetrydeck.com/privacy/">its own privacy policy</a>.</p>
+
 <h2>Data stored on your device</h2>
-<p>Your game progress, high scores, streaks, goals, this month's best, landmarks found, recordings of your best runs (your shadows), challenges friends have sent you, and settings (such as sound and which side the trick controls are on) are stored locally on your device only. They are not sent to the developer. Deleting the app deletes this data.</p>
+<p>Your game progress, high scores, streaks, goals, this month's best, landmarks found, recordings of your best runs (your shadows), challenges friends have sent you, and settings (such as sound, which side the trick controls are on, and the "Share anonymous usage data" switch) are stored locally on your device only, along with the random identifier used for anonymous usage counts. The stored copies stay on your device. If usage sharing is on, TelemetryDeck receives only the usage data described above (which can include rounded distances and scores, goal levels, and setting changes) and a hash of that identifier, and scores sent to Game Center when you're signed in go to Apple. Deleting the app deletes this data.</p>
 
 <h2>Game Center</h2>
 <p>Leaderboards are optional and provided by Apple's Game Center. If you are signed in to Game Center, your scores are submitted to Apple's leaderboards, including the Daily Mountain and monthly challenge boards, and your Game Center name may be shown to other players there.</p>
-<p>To show you standings in the game, such as the monthly challenge board and how your run compares with your Game Center friends' runs, the app reads players' Game Center names, ranks, and scores from Apple. It only displays them. It does not keep them or send them anywhere.</p>
-<p>Game Center is run by Apple and governed by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. You can sign out of Game Center at any time in your iPhone's Settings.</p>
+<p>To show you standings in the game, such as the monthly challenge board and how your run compares with your Game Center friends' runs, the app reads players' Game Center names, ranks, and scores from Apple. It only displays them and does not keep them. If usage sharing is on, the result screen can send TelemetryDeck a coarse range for your own rank (for example, 4–10; first place is sent as 1), without your name.</p>
+<p>Game Center scores and friends are handled by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. Apple asks for your permission before the game can read your Game Center friends list. On the Friends leaderboard, if that board is empty and you have not been asked yet, the game may show Apple's friends permission prompt. The game does not read the friends list if you decline, and it keeps only a count of friends, in memory, to choose what the empty board says. On the result screen it does not ask: it shows how your run compares with friends' runs only if you already allowed it. You can sign out of Game Center at any time in your iPhone's Settings.</p>
 
 <h2>Sharing and challenges</h2>
 <ul>
@@ -56,7 +62,7 @@
 <p>If you have chosen to share analytics with app developers in your iPhone's settings (Privacy &amp; Security › Analytics &amp; Improvements), Apple may share crash reports and usage statistics for the app with the developer. This information does not identify you personally, and you can turn it off at any time.</p>
 
 <h2>Children</h2>
-<p>The app does not knowingly collect personal information from children. The only personal information it can send is an email address you choose to type into Send feedback. If a child has sent us feedback with an email address, contact us and we will delete it.</p>
+<p>The app does not knowingly collect personal information from children. The only personal information the developer can receive from it is what you choose to type into Send feedback: the message, and an optional email address. If a child has sent us feedback, contact us and we will delete it.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the updated version will be posted on this page with a new effective date.</p>
